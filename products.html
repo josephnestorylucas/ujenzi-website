@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Browse all building materials at Ujenzi Solving Company Limited – Cement, Steel, Paint, Roofing, Tiles, Electrical, Plumbing, Tools and more.">
+  <title>Products – Ujenzi Solving Company Limited</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+<!-- Preloader -->
+<div id="preloader"><div class="spinner"></div></div>
+
+<!-- Search Overlay -->
+<div id="search-overlay">
+  <div class="search-box">
+    <button id="search-overlay-close" class="search-close"><i class="fas fa-times"></i></button>
+    <div class="search-box-inner">
+      <input id="search-overlay-input" class="search-input-overlay" type="text" placeholder="Search products, categories…" autocomplete="off">
+      <button class="search-btn-go">Search</button>
+    </div>
+    <div id="search-overlay-results" class="search-results-overlay"></div>
+  </div>
+</div>
+
+<!-- Modal -->
+<div id="modal-overlay" class="modal-overlay">
+  <div class="modal" id="modal-content"></div>
+</div>
+
+<!-- Navbar -->
+<nav id="navbar">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-brand">
+      <div class="nav-logo"><img src="img/ujenzi-logo.svg" alt="Ujenzi Solving Logo"></div>
+      <div class="nav-brand-text">
+        <span class="nav-brand-name">Ujenzi Solving</span>
+        <span class="nav-brand-tag">Company Limited</span>
+      </div>
+    </a>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="products.html" class="active">Products</a>
+      <a href="contact.html">Contact</a>
+    </div>
+    <div class="nav-actions">
+      <button class="nav-search-btn" title="Search"><i class="fas fa-search"></i></button>
+      <a href="#" data-whatsapp-link class="nav-whatsapp" target="_blank">
+        <i class="fab fa-whatsapp"></i> WhatsApp
+      </a>
+      <button class="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+  <div class="mobile-menu">
+    <a href="index.html">Home</a>
+    <a href="products.html" class="active">Products</a>
+    <a href="contact.html">Contact</a>
+    <a href="#" data-whatsapp-link class="mob-wa" target="_blank"><i class="fab fa-whatsapp"></i> Chat on WhatsApp</a>
+  </div>
+</nav>
+
+<!-- Page Hero -->
+<section class="page-hero">
+  <div class="container">
+    <h1><i class="fas fa-box-open" style="color:var(--secondary);margin-right:10px"></i>Our Products</h1>
+    <p>Browse our full catalogue of quality building materials — search, filter, and order on WhatsApp instantly.</p>
+  </div>
+</section>
+
+<!-- Filter Bar -->
+<div class="filter-bar" id="filter-bar">
+  <div class="filter-inner">
+    <div class="search-input-bar">
+      <i class="fas fa-search"></i>
+      <input id="products-search-input" type="text" placeholder="Search products…" autocomplete="off">
+    </div>
+    <div id="filter-cats" class="filter-cats"></div>
+  </div>
+</div>
+
+<!-- Products Grid -->
+<section class="section">
+  <div class="container">
+    <p id="products-count" class="products-count"></p>
+    <div id="products-full-grid" class="products-grid"></div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand-logo"><img src="img/ujenzi-logo.svg" alt="Ujenzi Solving Logo"></div>
+        <div class="footer-brand-name" data-company>Ujenzi Solving Company Limited</div>
+        <div class="footer-brand-tag" data-tagline>Quality Building Materials at Affordable Prices</div>
+        <div class="footer-social">
+          <a href="#" data-facebook class="footer-social-link" target="_blank" title="Facebook"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" data-instagram class="footer-social-link" target="_blank" title="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="#" data-whatsapp-link class="footer-social-link" target="_blank" title="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="products.html">Products</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Categories</h4>
+        <ul>
+          <li><a href="products.html?cat=Cement">Cement</a></li>
+          <li><a href="products.html?cat=Steel">Steel</a></li>
+          <li><a href="products.html?cat=Paint">Paint</a></li>
+          <li><a href="products.html?cat=Roofing">Roofing</a></li>
+          <li><a href="products.html?cat=Tiles">Tiles</a></li>
+          <li><a href="products.html?cat=Electrical">Electrical</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact Us</h4>
+        <div class="footer-contact-item"><i class="fas fa-map-marker-alt"></i><span data-address>Dar es Salaam, Tanzania</span></div>
+        <div class="footer-contact-item"><i class="fas fa-phone"></i><a href="#" data-phone>+255758123456</a></div>
+        <div class="footer-contact-item"><i class="fab fa-whatsapp"></i><a href="#" data-whatsapp-link target="_blank">WhatsApp</a></div>
+        <div class="footer-contact-item"><i class="fas fa-envelope"></i><a href="#" data-email>info@ujenzisolving.co.tz</a></div>
+      </div>
+    </div>
+  </div>
+  <div style="background:rgba(0,0,0,.2)">
+    <div class="container">
+      <div class="footer-bottom">
+        <span data-copyright>© 2026 Ujenzi Solving Company Limited. All Rights Reserved.</span>
+        <span>Built with <i class="fas fa-heart" style="color:var(--primary)"></i> in Tanzania</span>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<button id="back-to-top" title="Back to top"><i class="fas fa-chevron-up"></i></button>
+
+<script src="js/app.js"></script>
+<script src="js/products.js"></script>
+</body>
+</html>

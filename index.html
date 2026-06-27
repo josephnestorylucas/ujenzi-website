@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Ujenzi Solving Company Limited – Quality Building Materials at Affordable Prices in Dar es Salaam, Tanzania.">
+  <title>Ujenzi Solving Company Limited – Quality Building Materials</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+<!-- Preloader -->
+<div id="preloader"><div class="spinner"></div></div>
+
+<!-- Search Overlay -->
+<div id="search-overlay">
+  <div class="search-box">
+    <button id="search-overlay-close" class="search-close"><i class="fas fa-times"></i></button>
+    <div class="search-box-inner">
+      <input id="search-overlay-input" class="search-input-overlay" type="text" placeholder="Search products, categories…" autocomplete="off">
+      <button class="search-btn-go">Search</button>
+    </div>
+    <div id="search-overlay-results" class="search-results-overlay"></div>
+  </div>
+</div>
+
+<!-- Modal -->
+<div id="modal-overlay" class="modal-overlay">
+  <div class="modal" id="modal-content"></div>
+</div>
+
+<!-- Navbar -->
+<nav id="navbar">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-brand">
+      <div class="nav-logo"><img src="img/ujenzi-logo.svg" alt="Ujenzi Solving Logo"></div>
+      <div class="nav-brand-text">
+        <span class="nav-brand-name">Ujenzi Solving</span>
+        <span class="nav-brand-tag">Company Limited</span>
+      </div>
+    </a>
+    <div class="nav-links">
+      <a href="index.html" class="active">Home</a>
+      <a href="products.html">Products</a>
+      <a href="contact.html">Contact</a>
+    </div>
+    <div class="nav-actions">
+      <button class="nav-search-btn" title="Search"><i class="fas fa-search"></i></button>
+      <a href="#" data-whatsapp-link class="nav-whatsapp" target="_blank">
+        <i class="fab fa-whatsapp"></i> WhatsApp
+      </a>
+      <button class="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+  <div class="mobile-menu">
+    <a href="index.html">Home</a>
+    <a href="products.html">Products</a>
+    <a href="contact.html">Contact</a>
+    <a href="#" data-whatsapp-link class="mob-wa" target="_blank"><i class="fab fa-whatsapp"></i> Chat on WhatsApp</a>
+  </div>
+</nav>
+
+<!-- Hero -->
+<section class="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-pattern"></div>
+  <div class="container">
+    <div class="hero-content">
+      <div class="hero-badge"><i class="fas fa-certificate"></i> Trusted Building Materials Supplier</div>
+      <h1 class="hero-title">Quality Building Materials<br>at <span>Affordable Prices</span></h1>
+      <p class="hero-sub">Browse hundreds of building materials at Ujenzi Solving Company Limited. From cement to roofing, we have everything you need to build.</p>
+      <div class="hero-actions">
+        <a href="products.html" class="btn btn-primary"><i class="fas fa-box-open"></i> Browse Products</a>
+        <a href="contact.html" class="btn btn-outline"><i class="fas fa-envelope"></i> Contact Us</a>
+      </div>
+      <div class="hero-stats">
+        <div>
+          <div class="hero-stat-num">200+</div>
+          <div class="hero-stat-label">Products Available</div>
+        </div>
+        <div>
+          <div class="hero-stat-num">15+</div>
+          <div class="hero-stat-label">Categories</div>
+        </div>
+        <div>
+          <div class="hero-stat-num">5★</div>
+          <div class="hero-stat-label">Customer Rating</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Categories -->
+<section class="section" style="background:var(--white)">
+  <div class="container">
+    <div class="section-header">
+      <h2 class="section-title">Shop by Category</h2>
+      <p class="section-sub">Find exactly what you need from our wide range of building materials</p>
+    </div>
+    <div id="categories-grid" class="categories-grid"></div>
+  </div>
+</section>
+
+<!-- Products by Category -->
+<section class="section">
+  <div class="container">
+    <div class="section-header">
+      <h2 class="section-title">Our Products</h2>
+      <p class="section-sub">Quality materials for every stage of construction</p>
+    </div>
+    <div id="products-by-cat"></div>
+  </div>
+</section>
+
+<!-- Why Choose Us -->
+<section class="section" style="background:var(--white)">
+  <div class="container">
+    <div class="section-header">
+      <h2 class="section-title">Why Choose Us</h2>
+      <p class="section-sub">We are committed to quality, affordability, and fast service</p>
+    </div>
+    <div class="why-grid">
+      <div class="why-card">
+        <div class="why-icon"><i class="fas fa-medal"></i></div>
+        <div class="why-title">Genuine Products</div>
+        <p class="why-desc">We stock only certified, genuine building materials from trusted brands and manufacturers.</p>
+      </div>
+      <div class="why-card">
+        <div class="why-icon"><i class="fas fa-tags"></i></div>
+        <div class="why-title">Competitive Prices</div>
+        <p class="why-desc">Our prices are among the most competitive in Dar es Salaam — quality materials without breaking the budget.</p>
+      </div>
+      <div class="why-card">
+        <div class="why-icon"><i class="fab fa-whatsapp" style="color:var(--whatsapp)"></i></div>
+        <div class="why-title">Instant WhatsApp Orders</div>
+        <p class="why-desc">Order any product instantly on WhatsApp. Our team responds quickly to confirm and arrange delivery.</p>
+      </div>
+      <div class="why-card">
+        <div class="why-icon"><i class="fas fa-truck"></i></div>
+        <div class="why-title">Fast Delivery</div>
+        <p class="why-desc">We deliver building materials across Dar es Salaam and surrounding regions quickly and reliably.</p>
+      </div>
+      <div class="why-card">
+        <div class="why-icon"><i class="fas fa-headset"></i></div>
+        <div class="why-title">Expert Advice</div>
+        <p class="why-desc">Our experienced staff can advise you on the right materials for your specific construction needs.</p>
+      </div>
+      <div class="why-card">
+        <div class="why-icon"><i class="fas fa-warehouse"></i></div>
+        <div class="why-title">Large Stock</div>
+        <p class="why-desc">We maintain a large inventory ensuring that popular materials are always in stock and ready for collection or delivery.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="section">
+  <div class="container">
+    <div class="cta-banner">
+      <div class="cta-banner-content">
+        <h2>Ready to Start Your Project?</h2>
+        <p>Contact us on WhatsApp right now — our team is ready to help you find the right materials.</p>
+        <div class="cta-actions">
+          <a href="products.html" class="btn btn-outline"><i class="fas fa-box-open"></i> Browse Products</a>
+          <a href="#" data-whatsapp-link target="_blank" class="btn-whatsapp-lg">
+            <i class="fab fa-whatsapp"></i> Chat on WhatsApp
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand-logo"><img src="img/ujenzi-logo.svg" alt="Ujenzi Solving Logo"></div>
+        <div class="footer-brand-name" data-company>Ujenzi Solving Company Limited</div>
+        <div class="footer-brand-tag" data-tagline>Quality Building Materials at Affordable Prices</div>
+        <div class="footer-social">
+          <a href="#" data-facebook class="footer-social-link" target="_blank" title="Facebook"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" data-instagram class="footer-social-link" target="_blank" title="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="#" data-whatsapp-link class="footer-social-link" target="_blank" title="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html"><i class="fas fa-chevron-right" style="font-size:.65rem;margin-right:5px;color:var(--primary)"></i>Home</a></li>
+          <li><a href="products.html"><i class="fas fa-chevron-right" style="font-size:.65rem;margin-right:5px;color:var(--primary)"></i>Products</a></li>
+          <li><a href="contact.html"><i class="fas fa-chevron-right" style="font-size:.65rem;margin-right:5px;color:var(--primary)"></i>Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Categories</h4>
+        <ul>
+          <li><a href="products.html?cat=Cement">Cement</a></li>
+          <li><a href="products.html?cat=Steel">Steel</a></li>
+          <li><a href="products.html?cat=Paint">Paint</a></li>
+          <li><a href="products.html?cat=Roofing">Roofing</a></li>
+          <li><a href="products.html?cat=Tiles">Tiles</a></li>
+          <li><a href="products.html?cat=Electrical">Electrical</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact Us</h4>
+        <div class="footer-contact-item">
+          <i class="fas fa-map-marker-alt"></i>
+          <span data-address>Dar es Salaam, Tanzania</span>
+        </div>
+        <div class="footer-contact-item">
+          <i class="fas fa-phone"></i>
+          <a href="#" data-phone>+255758123456</a>
+        </div>
+        <div class="footer-contact-item">
+          <i class="fab fa-whatsapp"></i>
+          <a href="#" data-whatsapp-link target="_blank" data-phone>WhatsApp</a>
+        </div>
+        <div class="footer-contact-item">
+          <i class="fas fa-envelope"></i>
+          <a href="#" data-email>info@ujenzisolving.co.tz</a>
+        </div>
+        <div class="footer-contact-item">
+          <i class="fas fa-clock"></i>
+          <div>
+            <div data-hours-weekdays>Mon – Fri: 7:30 AM – 6:00 PM</div>
+            <div data-hours-saturday>Sat: 8:00 AM – 4:00 PM</div>
+            <div class="footer-hours" data-hours-sunday>Sun: Closed</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div style="background:rgba(0,0,0,.2)">
+    <div class="container">
+      <div class="footer-bottom">
+        <span data-copyright>© 2026 Ujenzi Solving Company Limited. All Rights Reserved.</span>
+        <span>Built with <i class="fas fa-heart" style="color:var(--primary)"></i> in Tanzania</span>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- Back to Top -->
+<button id="back-to-top" title="Back to top"><i class="fas fa-chevron-up"></i></button>
+
+<script src="js/app.js"></script>
+<script src="js/products.js"></script>
+</body>
+</html>
