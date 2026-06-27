@@ -35,7 +35,6 @@ function createProductCard(product) {
     <div class="product-body">
       <div class="product-name" onclick="openModal(${product.id})">${product.name}</div>
       <div class="product-desc">${product.description}</div>
-      <div class="product-price">${formatPrice(product.price)} <span>/ unit</span></div>
       <div class="product-footer">
         <a href="${productWhatsAppURL(product)}" target="_blank" class="btn-whatsapp" onclick="event.stopPropagation()">
           <i class="fab fa-whatsapp"></i> Order on WhatsApp
