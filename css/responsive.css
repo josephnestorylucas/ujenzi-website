@@ -2,6 +2,14 @@
    UJENZI SOLVING – Responsive Styles
    ======================================== */
 
+/* ---- Global overflow guard ---- */
+section, header, footer, nav, div {
+  max-width: 100%;
+}
+img, svg, video, iframe {
+  max-width: 100%;
+}
+
 /* ---- Tablet (≤ 1024px) ---- */
 @media (max-width: 1024px) {
   .products-grid { grid-template-columns: repeat(3, 1fr); }
@@ -30,10 +38,16 @@
   .why-grid { grid-template-columns: 1fr 1fr; }
 
   /* Filter */
-  .filter-inner { flex-direction: column; align-items: stretch; gap: 12px; }
-  .filter-cats { overflow-x: auto; flex-wrap: nowrap; padding-bottom: 4px; }
+  .filter-inner { flex-direction: column; align-items: stretch; gap: 12px; width: 100%; box-sizing: border-box; }
+  .search-input-bar { min-width: 0; width: 100%; box-sizing: border-box; }
+  .filter-cats { overflow-x: auto; flex-wrap: nowrap; padding-bottom: 4px; width: 100%; min-width: 0; }
   .filter-cats::-webkit-scrollbar { height: 4px; }
   .filter-cats::-webkit-scrollbar-thumb { background: var(--border); border-radius: 4px; }
+
+  /* Width clamp */
+  .container, .nav-inner, .filter-inner { box-sizing: border-box; }
+  .page-hero { overflow: hidden; }
+  .hero { overflow: hidden; }
 
   /* CTA */
   .cta-banner { padding: 40px 24px; }

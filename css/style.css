@@ -29,7 +29,12 @@
   --font-body:   'Inter', sans-serif;
 }
 
-html { scroll-behavior: smooth; font-size: 16px; }
+html {
+  scroll-behavior: smooth;
+  font-size: 16px;
+  overflow-x: hidden;
+  max-width: 100%;
+}
 
 body {
   font-family: var(--font-body);
@@ -37,6 +42,8 @@ body {
   background: var(--light);
   line-height: 1.6;
   overflow-x: hidden;
+  width: 100%;
+  max-width: 100%;
 }
 
 a { text-decoration: none; color: inherit; }
@@ -672,14 +679,15 @@ button { cursor: pointer; border: none; outline: none; font-family: var(--font-b
   padding: 16px 0;
   position: sticky; top: 70px; z-index: 100;
   box-shadow: 0 2px 8px rgba(0,0,0,.05);
+  width: 100%; max-width: 100%; overflow: hidden;
 }
 .filter-inner {
   display: flex; align-items: center; gap: 16px;
   max-width: 1200px; margin: 0 auto; padding: 0 20px;
-  flex-wrap: wrap;
+  flex-wrap: wrap; width: 100%;
 }
 .search-input-bar {
-  flex: 1; min-width: 220px;
+  flex: 1; min-width: 0;
   display: flex; align-items: center; gap: 10px;
   background: var(--light); border: 2px solid var(--border);
   border-radius: var(--radius-sm); padding: 9px 14px;
