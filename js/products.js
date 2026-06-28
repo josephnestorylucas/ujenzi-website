@@ -72,29 +72,12 @@ function renderCategoryCards() {
 function renderHomeProductSections() {
   const container = document.getElementById('products-by-cat');
   if (!container) return;
-  const cats = getCategories();
   container.innerHTML = '';
 
-  cats.forEach(cat => {
-    const catProducts = PRODUCTS.filter(p => p.category === cat).slice(0, 8);
-    if (!catProducts.length) return;
-
-    const section = document.createElement('div');
-    section.className = 'cat-section';
-    section.id = 'cat-' + cat.toLowerCase().replace(/\s+/g, '-');
-    section.innerHTML = `
-      <div class="cat-section-header">
-        <div class="cat-section-title">${cat}</div>
-        <a href="products.html?cat=${encodeURIComponent(cat)}" class="view-all">
-          View All <i class="fas fa-arrow-right"></i>
-        </a>
-      </div>
-      <div class="products-grid"></div>`;
-
-    const grid = section.querySelector('.products-grid');
-    catProducts.forEach(p => grid.appendChild(createProductCard(p)));
-    container.appendChild(section);
-  });
+  const grid = document.createElement('div');
+  grid.className = 'products-grid';
+  PRODUCTS.forEach(p => grid.appendChild(createProductCard(p)));
+  container.appendChild(grid);
 }
 
 /* ---- Products Page ---- */
