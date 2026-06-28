@@ -73,7 +73,8 @@
   .cat-name { font-size: .78rem; }
 
   .product-name { font-size: .85rem; }
-  .product-price { font-size: .95rem; }
+  .product-body { padding: 10px 10px 12px; }
+  .btn-whatsapp { font-size: .78rem; padding: 9px 8px; }
 
   .nav-brand-tag { display: none; }
 
